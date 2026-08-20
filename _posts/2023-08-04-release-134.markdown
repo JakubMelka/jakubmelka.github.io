@@ -4,6 +4,7 @@ layout: post
 title:  "New Release: PDF4QT Version 1.3.4 for Linux (August 3, 2023)"  
 date:   2023-08-04 12:27:33 +0100  
 categories: Releases
+translation_key: release-134
 ---
 
 I'm glad to introduce you to the latest version of my open-source PDF editor, PDF4QT, Version 1.3.4. 

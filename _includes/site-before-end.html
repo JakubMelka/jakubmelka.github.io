@@ -1,0 +1,10 @@
+{% if page.lang == 'ru' %}
+<script>
+  if (window.lightbox) {
+    lightbox.option({ albumLabel: 'Изображение %1 из %2' });
+    document.querySelectorAll('.lb-prev, .lb-next').forEach(element => {
+      element.setAttribute('aria-label', element.classList.contains('lb-prev') ? 'Предыдущее изображение' : 'Следующее изображение');
+    });
+  }
+</script>
+{% endif %}

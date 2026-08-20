@@ -1,0 +1,41 @@
+{% assign current_lang = page.lang | default: 'en' %}
+{% assign translation = site.data.i18n[current_lang] %}
+<nav class="nav nav--header">
+  <ul class="list list--nav">
+    {% for item in site.navigation_header %}
+      {% if item.url contains '://' %}
+        {% assign url = item.url %}
+      {% elsif current_lang == 'en' %}
+        {% assign url = item.url | relative_url %}
+      {% else %}
+        {% assign url = site.languages[current_lang].prefix | append: item.url | relative_url %}
+      {% endif %}
+      <li class="item item--nav{% if url == page.url %} item--current{% endif %}"><a href="{{ url }}">{{ translation.navigation[item.key] | default: item.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% include language-switcher.html %}
+  <button class="button button--nav" aria-label="{{ translation.ui.menu_toggle }}">
+    {% include icon.html id="nav" title=translation.ui.menu %}
+  </button>
+</nav>
+<script type="text/javascript">
+  const navList = document.querySelector('.header .list--nav')
+  const button = document.querySelector('.header .button--nav')
+  const collapseNav = () => {
+    if (document.body.clientWidth < 640) {
+      navList.style.setProperty('--listHeight', `-${navList.offsetHeight}px`)
+    } else {
+      navList.removeAttribute('style')
+    }
+    button.onclick = () => {
+      navList.style.setProperty('transition', 'margin .1s')
+      if (navList.style.getPropertyValue('--listHeight')) {
+        navList.style.removeProperty('--listHeight')
+      } else {
+        navList.style.setProperty('--listHeight', `-${navList.offsetHeight}px`)
+      }
+    }
+  }
+  collapseNav()
+  window.addEventListener('resize', collapseNav)
+</script>

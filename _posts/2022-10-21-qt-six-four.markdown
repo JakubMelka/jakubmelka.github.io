@@ -4,6 +4,7 @@ layout: post
 title:  "Build system changed to CMAKE, move to Qt 6.4"  
 date:   2022-10-21 12:29:53 +0100  
 categories: General
+translation_key: qt-six-four
 ---
 
 There is a major change in the build system, which now works both for Windows/Linux. Project now uses CMAKE and Qt 6.4.

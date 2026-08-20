@@ -4,6 +4,7 @@ layout: post
 title:  "Upcoming feature: Adjusting Colors for Visually Impaired Persons"  
 date:   2023-11-19 14:56:24 +0100  
 categories: Feature
+translation_key: visually-impaired
 ---
 
 

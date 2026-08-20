@@ -4,6 +4,7 @@ layout: post
 title:  "Upcoming feature: Create Bitonal Document from Scanned Pages"  
 date:   2023-11-17 17:12:07 +0100  
 categories: Feature
+translation_key: bitonic-documents
 ---
 
 In the digital era, handling large scanned documents, especially from old books, poses challenges. This article introduces a new feature in my software that addresses this issue. It allows the conversion of color images in these PDFs into bitonal or black-and-white format, significantly reducing file size. The feature also offers customization options during the conversion process, giving users control over the output. Learn how this innovative feature can transform the way we manage scanned documents.

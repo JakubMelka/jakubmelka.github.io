@@ -3,6 +3,7 @@ layout: post
 title:  "Welcome to PDF4QT"
 date:   2021-12-29 17:13:05 +0100  
 categories: General
+translation_key: welcome-to-pdf4qt
 ---
 
 I would like to introduce new software for processing PDF documents. Why start a new project from scratch when we already have [poppler](poppler.freedesktop.org/) or [ghostscript,](https://artifex.com/products/ghostscript/) and also popular viewers such as [Evince](https://wiki.gnome.org/Apps/Evince) or [Okular](https://okular.kde.org/cs/)? All of these are good, but are quite old and lack many functionalities compared to commercial solutions.

@@ -1,0 +1,26 @@
+{% assign current_lang = page.lang | default: 'en' %}
+{% assign key = page.translation_key %}
+<nav class="language-switcher" aria-label="{{ site.data.i18n[current_lang].ui.language }}">
+  <ul class="list list--nav">
+    {% for language in site.languages %}
+      {% assign code = language[0] %}
+      {% assign target_url = nil %}
+      {% if code == current_lang %}
+        {% assign target_url = page.url %}
+      {% elsif key %}
+        {% for candidate in site.pages %}
+          {% if candidate.translation_key == key and candidate.lang == code %}{% assign target_url = candidate.url %}{% endif %}
+        {% endfor %}
+        {% for candidate in site.posts %}
+          {% if candidate.translation_key == key and candidate.lang == code %}{% assign target_url = candidate.url %}{% endif %}
+        {% endfor %}
+        {% for candidate in site.ru_posts %}
+          {% if candidate.translation_key == key and candidate.lang == code %}{% assign target_url = candidate.url %}{% endif %}
+        {% endfor %}
+      {% endif %}
+      {% if target_url %}
+        <li class="item item--nav{% if code == current_lang %} item--current{% endif %}"><a lang="{{ language[1].locale }}" hreflang="{{ language[1].locale }}" href="{{ target_url | relative_url }}">{{ language[1].name }}</a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</nav>

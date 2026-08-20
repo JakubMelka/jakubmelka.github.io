@@ -4,6 +4,7 @@ layout: post
 title:  "How to annotate/markup a PDF document"  
 date:   2022-02-20 17:28:45 +0100  
 categories: Lectures
+translation_key: annotate
 ---
 
 PDF4QT ViewerProfi offers extensive annotation tools. You can annotate a PDF document with geometric shapes, sticky notes, stamps, text boxes and various forms of text highlighting. The tools are very easy to use, using your mouse to create annotations directly in the page of a PDF document. Go to the 'Insert' menu to start annotating your document. Annotator creates annotations as defined in the PDF 2.0 specifications.

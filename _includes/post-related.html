@@ -1,0 +1,3 @@
+{% assign current_lang = page.lang | default: 'en' %}{% assign translation = site.data.i18n[current_lang] %}
+<h3>{{ translation.ui.related_posts }}</h3>
+<ul class="list list--posts">{% assign related = site.related_posts %}{% for related_post in related limit: 3 %}{% if related_post.lang == current_lang %}<li class="item item--post"><article class="article article--post typeset"><h4><a href="{{ related_post.url | relative_url }}">{{ related_post.title }}</a></h4></article></li>{% endif %}{% endfor %}</ul>

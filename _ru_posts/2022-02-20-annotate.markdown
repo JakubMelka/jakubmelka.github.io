@@ -1,0 +1,52 @@
+---
+layout: post
+title: "Как создавать аннотации в PDF-документе"
+date: 2022-02-20 17:28:45 +0100
+categories: Лекции
+lang: ru
+translation_key: annotate
+---
+PDF4QT Viewer Profi предлагает развитые инструменты аннотирования: геометрические фигуры, заметки, штампы, текстовые блоки и выделение текста. Аннотации создаются на странице мышью через меню «Insert» в соответствии со спецификацией PDF 2.0.
+
+<!-- more -->
+## Заметки
+Заметки - небольшие маркеры с текстом. В подменю «Sticky Notes» меню «Insert» доступны варианты Comment, Help, Insert, Key, New Paragraph, Note и Paragraph, различающиеся внешним видом.
+
+<a class="bscreenshot-link" href="/assets/posts/03-sticky-note.png" data-lightbox="annot" data-title="Пример заметки."><img class="bscreenshot-image" src="/assets/posts/03-sticky-note-thumb.png" alt="Пример заметки." /></a>
+
+## Гиперссылка
+Команда «Hyperlink» в меню «Insert» создает кликабельную прямоугольную область. После выбора области укажите URL назначения.
+
+## Встроенный текст
+«Inline text» создает текстовый блок с заданным выравниванием и оформлением внутри выбранного прямоугольника.
+
+<a class="bscreenshot-link" href="/assets/posts/03-inline-text.png" data-lightbox="annot" data-title="Пример встроенного текста."><img class="bscreenshot-image" src="/assets/posts/03-inline-text-thumb.png" alt="Пример встроенного текста." /></a>
+
+## Линия, полилиния и многоугольник
+Линия может иметь наконечники, дополнительный текст и использоваться как размерная. Полилинии и многоугольники подходят для выделения областей; их внешний вид меняется в контекстном меню.
+
+<a class="bscreenshot-link" href="/assets/posts/03-line.png" data-lightbox="annot" data-title="Прямая линия и размерная линия со стрелкой."><img class="bscreenshot-image" src="/assets/posts/03-line-thumb.png" alt="Прямая линия и размерная линия со стрелкой." /></a>
+<a class="bscreenshot-link" href="/assets/posts/03-polyline.png" data-lightbox="annot" data-title="Пример аннотации-полилинии."><img class="bscreenshot-image" src="/assets/posts/03-polyline-thumb.png" alt="Пример аннотации-полилинии." /></a>
+<a class="bscreenshot-link" href="/assets/posts/03-polygon.png" data-lightbox="annot" data-title="Примеры многоугольных аннотаций с разной заливкой."><img class="bscreenshot-image" src="/assets/posts/03-polygon-thumb.png" alt="Примеры многоугольных аннотаций с разной заливкой." /></a>
+
+## Эллипс и произвольная кривая
+Эллипс - фигура с прозрачной заливкой. Произвольная кривая рисуется удерживанием левой кнопки мыши.
+
+<a class="bscreenshot-link" href="/assets/posts/03-ellipse.png" data-lightbox="annot" data-title="Пример аннотации-эллипса."><img class="bscreenshot-image" src="/assets/posts/03-ellipse-thumb.png" alt="Пример аннотации-эллипса." /></a>
+<a class="bscreenshot-link" href="/assets/posts/03-freehand-curve.png" data-lightbox="annot" data-title="Пример произвольной кривой."><img class="bscreenshot-image" src="/assets/posts/03-freehand-curve-thumb.png" alt="Пример произвольной кривой." /></a>
+
+## Штампы и разметка текста
+Штампы используются как отметки и могут быть удалены после завершения работы. Для разметки текста доступны Highlight, Underline, Strikeout и Squiggly.
+
+<a class="bscreenshot-link" href="/assets/posts/03-stamp.png" data-lightbox="annot" data-title="Штампы с разным текстом и цветом."><img class="bscreenshot-image" src="/assets/posts/03-stamp-thumb.png" alt="Штампы с разным текстом и цветом." /></a>
+<a class="bscreenshot-link" href="/assets/posts/03-text-highlight.png" data-lightbox="annot" data-title="Четыре типа разметки текста."><img class="bscreenshot-image" src="/assets/posts/03-text-highlight-thumb.png" alt="Четыре типа разметки текста." /></a>
+
+## Редактирование, клонирование и удаление
+Существующие аннотации можно изменить, удалить или клонировать на несколько страниц через контекстное меню. Диалог «Clone to Multiple Pages» позволяет выбрать целевые страницы.
+
+## Примечания
+- Аннотации сохраняются в PDF-файле в стандартном формате PDF 2.0.
+- Используйте Undo/Redo для отмены и повтора действий.
+- Модуль «Redact» помогает удалять конфиденциальные данные, отмеченные аннотациями.
+
+<script src="/lightbox2/js/lightbox-plus-jquery.js"></script>

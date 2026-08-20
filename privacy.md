@@ -4,6 +4,7 @@ title: Privacy Policy
 permalink: /privacy/
 indexing: false
 sitemap: true
+translation_key: privacy
 ---
 
 ### Introduction

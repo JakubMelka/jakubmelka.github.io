@@ -1,0 +1,39 @@
+site:
+  name: PDF4QT
+  title: PDF4QT - редактор и просмотрщик PDF с открытым исходным кодом
+  description: PDF4QT - редактор PDF с открытым исходным кодом, библиотекой C++, приложениями для просмотра и редактирования PDF-документов и инструментом командной строки.
+ui:
+  menu_toggle: Переключить меню
+  menu: Меню
+  language: Язык
+  search_term: "Поисковый запрос:"
+  search_placeholder: например, возможности
+  no_results: По вашему запросу ничего не найдено.
+  search_noscript: Для работы поиска включите JavaScript.
+  newer: Новее
+  older: Раньше
+  page: Страница
+  of: из
+  about_site: О сайте
+  index: Содержание
+  related_posts: Похожие публикации
+  no_related_posts: Похожих публикаций нет.
+  no_categories: Публикаций по категориям нет.
+  image: Изображение
+  previous_image: Предыдущее изображение
+  next_image: Следующее изображение
+  created_by: Автор -
+  logo: Логотип редактора и просмотрщика PDF4QT
+  share_x: Поделиться в X
+  share_facebook: Поделиться в Facebook
+  share_email: Отправить по почте
+  share_email_body: "Посмотрите эту страницу: "
+navigation:
+  home: Главная
+  blog: Блог
+  screenshots: Скриншоты
+  categories: Категории
+  search: Поиск
+  source: Исходный код
+  download: Скачать
+  links: Ссылки

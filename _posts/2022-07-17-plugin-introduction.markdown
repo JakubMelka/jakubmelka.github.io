@@ -4,6 +4,7 @@ layout: post
 title:  "Introduction to plug-ins"  
 date:   2022-07-16 17:13:12 +0100  
 categories: Lectures
+translation_key: plugin-introduction
 ---
 
 PDF4QT Viewer Profi uses plug-ins to provide additional features to users. There are currently seven plug-ins, which the user can turn on/off in the Options dialog. They are turned off by default.

@@ -1,0 +1,4 @@
+{% assign current_lang = page.lang | default: 'en' %}{% assign translation = site.data.i18n[current_lang] %}
+{% if site.navigation_footer %}
+<nav class="nav nav--footer"><ul class="list list--nav">{% for item in site.navigation_footer %}{% if item.url contains '://' %}{% assign url = item.url %}{% else %}{% assign url = item.url | relative_url %}{% endif %}<li class="item item--nav"><a href="{{ url }}">{{ translation.ui[item.key] | default: item.title }} {{ site.author }}</a></li>{% endfor %}</ul></nav>
+{% endif %}
