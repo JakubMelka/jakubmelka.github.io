@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% include site-header.html %}
+<main class="main container"><div class="content"><article class="article article--page typeset"><h1>{{ page.title }}</h1>{{ content }}</article>{% assign categories = site.ru_posts | map: 'categories' | join: ',' | split: ',' | uniq | sort %}{% for category in categories %}<section class="section typeset"><h2 id="{{ category | slugify }}">{{ category }}</h2><ul class="list list--posts">{% for post in site.ru_posts %}{% if post.categories contains category %}<li class="item item--post"><article class="article article--post typeset"><h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>{% assign page = post %}{% include post-meta.html %}{{ post.excerpt | truncatewords: 60 | markdownify }}</article></li>{% endif %}{% endfor %}</ul></section>{% unless forloop.last %}<hr>{% endunless %}{% endfor %}</div>{% if page.aside == true %}{% include site-aside.html align='left' %}{% endif %}</main>
+{% include site-footer.html %}

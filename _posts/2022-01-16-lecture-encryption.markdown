@@ -3,6 +3,7 @@ layout: post
 title:  "Encrypting a PDF document with a strong encryption algorithm or decrypting it"  
 date:   2022-01-16 15:27:33 +0100  
 categories: Lectures
+translation_key: lecture-encryption
 ---
 
 When you want to protect a sensitive PDF document from unauthorized access, you may want to encrypt it using a strong encryption algorithm. Standard PDF 2.0 offers two ways to encrypt a PDF document. The first is password protection, the second certificate protection. PDF4QT supports the first option by utilizing strong **AES-256** encryption, or for backward compatibility, RC4 and AES-128 encryption.

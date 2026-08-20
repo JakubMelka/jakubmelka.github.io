@@ -1,0 +1,2 @@
+{% assign current_lang = page.lang | default: 'en' %}{% assign prefix = site.languages[current_lang].prefix %}
+<nav class="nav"><ul class="list list--nav">{% for item in site.html_pages %}{% if item.lang == current_lang and item.title != false %}{% unless item.url contains '/page' or item.url contains '/404.html' %}<li class="item item--nav"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>{% endunless %}{% endif %}{% endfor %}</ul></nav>

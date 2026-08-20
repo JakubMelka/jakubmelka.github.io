@@ -1,0 +1,3 @@
+{% assign current_lang = page.lang | default: 'en' %}{% assign translation = site.data.i18n[current_lang] %}
+{% assign home_url = site.languages[current_lang].prefix | default: '' %}
+<a class="logo" href="{{ home_url | append: '/' | relative_url }}"><img src="{{ site.logo | relative_url }}" alt="{{ translation.ui.logo }}"/></a>

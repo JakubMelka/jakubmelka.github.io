@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.languages[page.lang].locale | default: site.lang | default: "en-US" }}">
 
   <head>
   
@@ -22,17 +22,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <meta name="robots" content="noindex">
     {% endif %}
 
-    {% if page.collectionpage %}
-      {% seo title=false %}
-
-      {% assign collectiondata = site.collections | where: "label", page.collectionpage | first %}
-      <title>{{ collectiondata.title }} - {{ site.title }}</title>
-      <meta property="og:title" content="{{ collectiondata.title }}">
-      <meta name="description" content="{{ collectiondata.description }}">
-      <meta property="og:description" content="{{ collectiondata.description }}">
-    {% else %}
-      {% seo %}
-    {% endif %}
+    {% include site-seo.html %}
     {% if site.fonts.preconnect_urls %}
       {% for url in site.fonts.preconnect_urls %}
         <link rel="preconnect" href="{{ url }}" crossorigin />

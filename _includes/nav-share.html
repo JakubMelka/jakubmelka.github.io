@@ -1,0 +1,6 @@
+{% assign current_lang = page.lang | default: 'en' %}{% assign translation = site.data.i18n[current_lang] %}{% assign url = site.url | append: site.baseurl | append: page.url %}
+<div class="share">
+  <a class="button" href="https://twitter.com/intent/tweet/?url={{ url }}&text={{ page.title | uri_escape }}" style="background: #0d94e7">{{ translation.ui.share_x }} {% include icon.html id="twitter" title="X" %}</a>
+  <a class="button" href="https://facebook.com/sharer/sharer.php?u={{ url }}" style="background: #3B5998">{{ translation.ui.share_facebook }} {% include icon.html id="facebook" title="Facebook" %}</a>
+  <a class="button" href="mailto:?subject={{ page.title | uri_escape }}&body={{ translation.ui.share_email_body | uri_escape }}{{ url }}">{{ translation.ui.share_email }} {% include icon.html id="email" title=translation.ui.share_email %}</a>
+</div>

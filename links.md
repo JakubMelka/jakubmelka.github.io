@@ -5,6 +5,7 @@ feature_text: |
 feature_image: "/assets/main.png"  
 excerpt: "This link will take you to the source repository:"  
 aside: true
+translation_key: links
 ---
 
 This link will take you to the source repository and releases:

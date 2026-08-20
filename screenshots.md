@@ -5,6 +5,7 @@ feature_text: |
 feature_image: "/assets/main.png"  
 excerpt: "On this page you will see screenshots from PDF4QT applications."
 aside: true
+translation_key: screenshots
 ---
 
 On this page you will see screenshots of PDF4QT applications.

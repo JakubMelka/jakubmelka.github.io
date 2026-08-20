@@ -1,0 +1,13 @@
+{% assign current_lang = page.lang | default: 'en' %}
+{% assign key = page.translation_key %}
+{% if key %}
+  {% for language in site.languages %}
+    {% assign code = language[0] %}
+    {% assign target_url = nil %}
+    {% for candidate in site.pages %}{% if candidate.translation_key == key and candidate.lang == code %}{% assign target_url = candidate.url %}{% endif %}{% endfor %}
+    {% for candidate in site.posts %}{% if candidate.translation_key == key and candidate.lang == code %}{% assign target_url = candidate.url %}{% endif %}{% endfor %}
+    {% for candidate in site.ru_posts %}{% if candidate.translation_key == key and candidate.lang == code %}{% assign target_url = candidate.url %}{% endif %}{% endfor %}
+    {% if target_url %}<link rel="alternate" hreflang="{{ language[1].locale }}" href="{{ target_url | absolute_url }}">{% endif %}
+    {% if target_url and language[1].default %}<link rel="alternate" hreflang="x-default" href="{{ target_url | absolute_url }}">{% endif %}
+  {% endfor %}
+{% endif %}

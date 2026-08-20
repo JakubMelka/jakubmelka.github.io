@@ -1,0 +1,39 @@
+site:
+  name: PDF4QT
+  title: PDF4QT - Open-source PDF editor and reader
+  description: PDF4QT is an open-source PDF editor with a C++ library, applications for viewing and editing PDF documents, and a command-line tool.
+ui:
+  menu_toggle: Menu toggle
+  menu: Menu
+  language: Language
+  search_term: "Search term:"
+  search_placeholder: e.g. About us
+  no_results: Sorry, nothing was found.
+  search_noscript: Please enable JavaScript to use the search form.
+  newer: Newer
+  older: Older
+  page: Page
+  of: of
+  about_site: About this site
+  index: Index
+  related_posts: Related posts
+  no_related_posts: There are no related posts.
+  no_categories: There are no categorised posts.
+  image: Image
+  previous_image: Previous image
+  next_image: Next image
+  created_by: Created by
+  logo: PDF4QT open-source PDF editor and reader logo
+  share_x: Share on X
+  share_facebook: Share on Facebook
+  share_email: Share by email
+  share_email_body: "Hey, check out this: "
+navigation:
+  home: Home
+  blog: Blog
+  screenshots: Screenshots
+  categories: Categories
+  search: Search
+  source: Source
+  download: Download
+  links: Links

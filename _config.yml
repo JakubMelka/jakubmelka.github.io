@@ -63,12 +63,10 @@ timezone: Europe/Prague # Timezone for blog posts and alike
 # 5. Collections
 collections:
   posts:
-    title: Posts # Needed for Siteleaf
     output: true
-    description: "Official blog about PDF4QT software" # The post list page content
-    feature_text: |
-      # <font face="Sans Serif">Welcome to the blog</font>
-    feature_image: "/assets/main.png"
+  ru_posts:
+    output: true
+    permalink: /ru/:year/:month/:day/:title/
 
 # 6. Jekyll collections settings
 defaults:
@@ -83,12 +81,14 @@ defaults:
       type: "posts"
     values:
       layout: post # Set the default layout for posts
+      lang: en
   -
     scope:
       path: ""
       type: "pages"
     values:
       layout: page # Set the default layout for pages
+      lang: en
 
 # 7. Site settings
 encoding: utf-8 # Make sure the encoding is right
@@ -98,6 +98,16 @@ logo: "/assets/logos/logo.svg" # Site logo, also used in jekyll-seo-tag
 description: "PDF4QT is open source PDF editor. It contains C++ library and applications for viewing/editing PDF documents and a command line tool." # Site description and default description, also used in jekyll-seo-tag
 url: "https://jakubmelka.github.io" # Site url, also used in jekyll-seo-tag
 baseurl: ""
+languages:
+  en:
+    locale: en-GB
+    name: English
+    prefix: ""
+    default: true
+  ru:
+    locale: ru-RU
+    name: Русский
+    prefix: /ru
 repo: "https://github.com/JakubMelka/jakubmelka.github.io"
 email: ""
 # disqus: "alembic-1" # Blog post comments, uncomment the option and set the site ID from your Disqus account
@@ -122,24 +132,33 @@ favicons: # Favicons are also used in the manifest file. Syntax is 'size: path'
 # 9. Site navigation
 navigation_header:
 - title: Home
+  key: home
   url: /
 - title: Blog
+  key: blog
   url: /blog/
 - title: Screenshots
+  key: screenshots
   url: /screenshots/
 - title: Categories
+  key: categories
   url: /categories/
 - title: Search
+  key: search
   url: /search/
 - title: Source
+  key: source
   url: https://github.com/JakubMelka/PDF4QT
 - title: Download
+  key: download
   url: https://github.com/JakubMelka/PDF4QT/releases
 - title: Links
+  key: links
   url: /links/
 
 navigation_footer:
 - title: Created by Jakub Melka
+  key: created_by
   url: https://github.com/JakubMelka
 
 social_links: # Appears in sidebar. Set the urls then uncomment and comment out as desired

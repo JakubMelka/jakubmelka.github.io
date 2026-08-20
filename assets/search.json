@@ -1,0 +1,9 @@
+---
+layout: null
+sitemap: false
+---
+[
+{% assign first = true %}
+{% for collection in site.collections %}{% if collection.output != false %}{% for doc in collection.docs %}{% if doc.sitemap != false %}{% unless first %},{% endunless %}{% assign first = false %}{"title":{{ doc.title | jsonify }},"excerpt":{{ doc.excerpt | markdownify | strip_html | jsonify }},"content":{{ doc.content | markdownify | strip_html | jsonify }},"url":{{ doc.url | relative_url | jsonify }},"lang":{{ doc.lang | default: 'en' | jsonify }}}{% endif %}{% endfor %}{% endif %}{% endfor %}
+{% for page in site.html_pages %}{% if page.sitemap != false and page.title != null %},{"title":{{ page.title | jsonify }},"excerpt":{{ page.excerpt | markdownify | strip_html | jsonify }},"content":{{ page.content | markdownify | strip_html | jsonify }},"url":{{ page.url | relative_url | jsonify }},"lang":{{ page.lang | default: 'en' | jsonify }}}{% endif %}{% endfor %}
+]
